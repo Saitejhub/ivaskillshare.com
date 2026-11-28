@@ -1,0 +1,111 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>How It Works | IvaSkillShare</title>
+  <link rel="stylesheet" href="./assets/style.css">
+</head>
+<body>
+  <div class="announcement-bar">Discover your potential. Learn something new. Grow with IvaSkillShare.</div>
+  <header class="header">
+    <div class="container nav">
+      <a href="./index.html" class="logo"><span class="logo-symbol">I</span><span class="logo-text">Iva<span>SkillShare</span></span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false" aria-controls="mainNavigation"><span></span><span></span><span></span></button>
+      <nav class="navigation" id="mainNavigation">
+        <a href="./index.html">Home</a><a href="./about.html">About</a><a href="./courses.html">Courses</a><a href="./how-it-works.html" class="active">How It Works</a><a href="./tutors.html">Tutors</a><a href="./testimonials.html">Testimonials</a><a href="./faq.html">FAQ</a><a href="./contact.html" class="nav-button">Get Started <span>↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="inner-hero">
+      <div class="container inner-hero-content">
+        <div class="breadcrumbs"><a href="./index.html">Home</a> / How It Works</div>
+        <span class="section-label">A SIMPLE WAY TO BEGIN</span>
+        <h1>From curious to<br><span>confident.</span></h1>
+        <p>Starting something new doesn't need to be complicated. Follow a few simple steps to explore your learning journey.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-heading centered">
+          <span class="section-label">YOUR LEARNING JOURNEY</span>
+          <h2 class="section-title">Three steps. <span>New possibilities.</span></h2>
+          <p class="section-description">A simple guide to discovering learning opportunities with IvaSkillShare.</p>
+        </div>
+
+        <div class="steps-grid">
+          <article class="step-card">
+            <span class="step-number">01</span>
+            <div class="step-icon">⌕</div>
+            <h3>Explore</h3>
+            <p>Start by browsing learning categories. Think about what interests you and what you'd like to discover.</p>
+          </article>
+          <article class="step-card">
+            <span class="step-number">02</span>
+            <div class="step-icon">◎</div>
+            <h3>Make a Connection</h3>
+            <p>Find an opportunity that suits your interests and contact us to learn more about the next steps.</p>
+          </article>
+          <article class="step-card">
+            <span class="step-number">03</span>
+            <div class="step-icon">↗</div>
+            <h3>Start Growing</h3>
+            <p>Begin your learning experience, practise your skills and keep discovering what you're capable of.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="background:var(--light)">
+      <div class="container mission-grid">
+        <div>
+          <span class="section-label">MAKE IT YOUR OWN</span>
+          <h2 class="section-title">Your interests. Your pace. <span>Your journey.</span></h2>
+          <p>Learning looks different for everyone. You might be exploring a new hobby, developing a creative skill or taking your first steps into technology.</p>
+          <p>Choose an area that interests you and reach out to discuss the available learning options.</p>
+          <a href="./courses.html" class="button button-dark" style="margin-top:24px">Browse Learning Areas ↗</a>
+        </div>
+        <img src="./assets/images/hero-learning.jpg" alt="Learner exploring a new subject">
+      </div>
+    </section>
+
+    <section class="cta-section">
+      <div class="container cta-content">
+        <span class="section-label">TAKE YOUR FIRST STEP</span>
+        <h2>Ready to discover<br><span>what you can do?</span></h2>
+        <p>Explore learning areas or contact us to discuss your interests.</p>
+        <div class="hero-buttons"><a href="./courses.html" class="button button-gold">Explore Courses ↗</a><a href="./contact.html" class="button button-outline">Contact Us</a></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand"><a href="./index.html" class="logo footer-logo"><span class="logo-symbol">I</span><span class="logo-text">Iva<span>SkillShare</span></span></a><p>A space to discover interests, develop skills and make learning an inspiring experience.</p></div>
+      <div class="footer-column"><h4>Explore</h4><a href="./about.html">About Us</a><a href="./courses.html">Courses</a><a href="./how-it-works.html">How It Works</a><a href="./tutors.html">Tutors</a></div>
+      <div class="footer-column"><h4>Information</h4><a href="./testimonials.html">Testimonials</a><a href="./faq.html">FAQs</a><a href="./contact.html">Contact Us</a></div>
+      <div class="footer-column"><h4>Start Learning</h4><p>Ready to discover something new?</p><a class="footer-cta" href="./courses.html">Explore Courses ↗</a></div>
+    </div>
+    <div class="footer-bottom"><p>© 2026 IvaSkillShare. All rights reserved.</p><p>Learn. Create. Grow.</p></div>
+  </div></footer>
+
+  <script>
+    const menuToggle = document.getElementById("menuToggle");
+    const navigation = document.getElementById("mainNavigation");
+    menuToggle.addEventListener("click", () => {
+      const open = navigation.classList.toggle("nav-open");
+      menuToggle.classList.toggle("menu-active", open);
+      menuToggle.setAttribute("aria-expanded", String(open));
+    });
+    navigation.querySelectorAll("a").forEach(link => link.addEventListener("click", () => {
+      navigation.classList.remove("nav-open");
+      menuToggle.classList.remove("menu-active");
+      menuToggle.setAttribute("aria-expanded", "false");
+    }));
+  </script>
+</body>
+</html>
