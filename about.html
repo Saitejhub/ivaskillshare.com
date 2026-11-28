@@ -1,0 +1,128 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us | IvaSkillShare</title>
+  <link rel="stylesheet" href="./assets/style.css">
+</head>
+<body>
+  <div class="announcement-bar">Discover your potential. Learn something new. Grow with IvaSkillShare.</div>
+
+  <header class="header">
+    <div class="container nav">
+      <a href="./index.html" class="logo">
+        <span class="logo-symbol">I</span>
+        <span class="logo-text">Iva<span>SkillShare</span></span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false" aria-controls="mainNavigation">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="navigation" id="mainNavigation">
+        <a href="./index.html">Home</a>
+        <a href="./about.html" class="active">About</a>
+        <a href="./courses.html">Courses</a>
+        <a href="./how-it-works.html">How It Works</a>
+        <a href="./tutors.html">Tutors</a>
+        <a href="./testimonials.html">Testimonials</a>
+        <a href="./faq.html">FAQ</a>
+        <a href="./contact.html" class="nav-button">Get Started <span>↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="inner-hero">
+      <div class="container inner-hero-content">
+        <div class="breadcrumbs"><a href="./index.html">Home</a> / About Us</div>
+        <span class="section-label">OUR STORY</span>
+        <h1>Learning with purpose.<br><span>Growing together.</span></h1>
+        <p>Discover the thinking behind IvaSkillShare and our belief that learning can open doors to new possibilities.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container mission-grid">
+        <img src="./assets/images/about-learning.jpg" alt="Creative learning experience">
+        <div>
+          <span class="section-label">WHO WE ARE</span>
+          <h2 class="section-title">A little curiosity can lead to <span>big things.</span></h2>
+          <p>IvaSkillShare is built around a simple idea: everyone should have the opportunity to discover interests, develop useful skills and enjoy learning.</p>
+          <p>We aim to bring learners and tutors together through a welcoming space for exploration, creativity and personal growth.</p>
+          <p>Whether you're taking your first step into a new subject or building on an existing passion, there's always something more to discover.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="background:var(--light)">
+      <div class="container">
+        <div class="section-heading centered">
+          <span class="section-label">WHAT GUIDES US</span>
+          <h2 class="section-title">Our purpose and <span>values.</span></h2>
+          <p class="section-description">The principles behind the IvaSkillShare learning experience.</p>
+        </div>
+        <div class="content-grid">
+          <article class="content-card">
+            <span class="benefit-icon">◎</span>
+            <h3>Our Mission</h3>
+            <p>To encourage meaningful learning by helping people explore interests, connect with knowledge and develop confidence.</p>
+          </article>
+          <article class="content-card">
+            <span class="benefit-icon">✦</span>
+            <h3>Our Vision</h3>
+            <p>To create a welcoming learning community where curiosity is encouraged and personal growth is celebrated.</p>
+          </article>
+          <article class="content-card">
+            <span class="benefit-icon">✳</span>
+            <h3>Our Values</h3>
+            <p>Creativity, curiosity, inclusion, encouragement and a commitment to making learning an enjoyable experience.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-section">
+      <div class="container cta-content">
+        <span class="section-label">DISCOVER WHAT'S POSSIBLE</span>
+        <h2>Your learning journey<br><span>starts here.</span></h2>
+        <p>Explore subjects, discover new interests and take your next step with IvaSkillShare.</p>
+        <div class="hero-buttons">
+          <a href="./courses.html" class="button button-gold">Explore Courses ↗</a>
+          <a href="./contact.html" class="button button-outline">Contact Us</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="./index.html" class="logo footer-logo"><span class="logo-symbol">I</span><span class="logo-text">Iva<span>SkillShare</span></span></a>
+          <p>A space to discover interests, develop skills and make learning an inspiring experience.</p>
+        </div>
+        <div class="footer-column"><h4>Explore</h4><a href="./about.html">About Us</a><a href="./courses.html">Courses</a><a href="./how-it-works.html">How It Works</a><a href="./tutors.html">Tutors</a></div>
+        <div class="footer-column"><h4>Information</h4><a href="./testimonials.html">Testimonials</a><a href="./faq.html">FAQs</a><a href="./contact.html">Contact Us</a></div>
+        <div class="footer-column"><h4>Start Learning</h4><p>Ready to discover something new?</p><a class="footer-cta" href="./courses.html">Explore Courses ↗</a></div>
+      </div>
+      <div class="footer-bottom"><p>© 2026 IvaSkillShare. All rights reserved.</p><p>Learn. Create. Grow.</p></div>
+    </div>
+  </footer>
+
+  <script>
+    const menuToggle = document.getElementById("menuToggle");
+    const navigation = document.getElementById("mainNavigation");
+    menuToggle.addEventListener("click", () => {
+      const open = navigation.classList.toggle("nav-open");
+      menuToggle.classList.toggle("menu-active", open);
+      menuToggle.setAttribute("aria-expanded", String(open));
+    });
+    navigation.querySelectorAll("a").forEach(link => link.addEventListener("click", () => {
+      navigation.classList.remove("nav-open");
+      menuToggle.classList.remove("menu-active");
+      menuToggle.setAttribute("aria-expanded", "false");
+    }));
+  </script>
+</body>
+</html>
