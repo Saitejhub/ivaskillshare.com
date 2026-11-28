@@ -1,0 +1,102 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Tutors | IvaSkillShare</title>
+  <link rel="stylesheet" href="./assets/style.css">
+</head>
+<body>
+  <div class="announcement-bar">Discover your potential. Learn something new. Grow with IvaSkillShare.</div>
+  <header class="header">
+    <div class="container nav">
+      <a href="./index.html" class="logo"><span class="logo-symbol">I</span><span class="logo-text">Iva<span>SkillShare</span></span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false" aria-controls="mainNavigation"><span></span><span></span><span></span></button>
+      <nav class="navigation" id="mainNavigation">
+        <a href="./index.html">Home</a><a href="./about.html">About</a><a href="./courses.html">Courses</a><a href="./how-it-works.html">How It Works</a><a href="./tutors.html" class="active">Tutors</a><a href="./testimonials.html">Testimonials</a><a href="./faq.html">FAQ</a><a href="./contact.html" class="nav-button">Get Started <span>↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="inner-hero">
+      <div class="container inner-hero-content">
+        <div class="breadcrumbs"><a href="./index.html">Home</a> / Tutors</div>
+        <span class="section-label">PEOPLE WHO INSPIRE</span>
+        <h1>Guidance that helps<br><span>you grow.</span></h1>
+        <p>Discover the value of learning with people who are passionate about sharing their knowledge and experience.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-heading centered">
+          <span class="section-label">MEET THE TUTOR COMMUNITY</span>
+          <h2 class="section-title">Knowledge grows when <span>it's shared.</span></h2>
+          <p class="section-description">These are illustrative profile examples to demonstrate how tutor information can appear on the website.</p>
+        </div>
+
+        <div class="tutor-grid">
+          <article class="tutor-card">
+            <div class="tutor-image"><img src="./assets/images/tutor-one.jpg" alt="Illustrative art tutor profile"></div>
+            <div class="tutor-details"><span>ART & DESIGN</span><h3>Olivia Bennett</h3><p>Creative learning and visual arts</p></div>
+          </article>
+          <article class="tutor-card">
+            <div class="tutor-image"><img src="./assets/images/tutor-two.jpg" alt="Illustrative music tutor profile"></div>
+            <div class="tutor-details"><span>MUSIC & ARTS</span><h3>Daniel Carter</h3><p>Music and creative expression</p></div>
+          </article>
+          <article class="tutor-card">
+            <div class="tutor-image"><img src="./assets/images/tutor-three.jpg" alt="Illustrative technology tutor profile"></div>
+            <div class="tutor-details"><span>TECHNOLOGY</span><h3>Amelia Brooks</h3><p>Coding and digital skills</p></div>
+          </article>
+          <article class="tutor-card">
+            <div class="tutor-image"><img src="./assets/images/tutor-four.jpg" alt="Illustrative personal development tutor profile"></div>
+            <div class="tutor-details"><span>PERSONAL DEVELOPMENT</span><h3>Lucas Anderson</h3><p>Confidence and communication</p></div>
+          </article>
+        </div>
+
+        <p class="demo-note">Important: Names, photographs and tutor descriptions above are illustrative placeholders. Replace them with real, approved tutor profiles before publishing.</p>
+      </div>
+    </section>
+
+    <section class="section" style="background:var(--light)">
+      <div class="container mission-grid">
+        <div>
+          <span class="section-label">SHARE WHAT YOU KNOW</span>
+          <h2 class="section-title">Have a skill worth <span>sharing?</span></h2>
+          <p>We welcome enquiries from people interested in sharing their knowledge, experience and enthusiasm for learning.</p>
+          <p>Contact us to discuss potential tutor opportunities and how you could contribute to the IvaSkillShare community.</p>
+          <a href="./contact.html" class="button button-dark" style="margin-top:22px">Become a Tutor ↗</a>
+        </div>
+        <img src="./assets/images/hero-creativity.jpg" alt="Creative teaching and learning">
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand"><a href="./index.html" class="logo footer-logo"><span class="logo-symbol">I</span><span class="logo-text">Iva<span>SkillShare</span></span></a><p>A space to discover interests, develop skills and make learning an inspiring experience.</p></div>
+      <div class="footer-column"><h4>Explore</h4><a href="./about.html">About Us</a><a href="./courses.html">Courses</a><a href="./how-it-works.html">How It Works</a><a href="./tutors.html">Tutors</a></div>
+      <div class="footer-column"><h4>Information</h4><a href="./testimonials.html">Testimonials</a><a href="./faq.html">FAQs</a><a href="./contact.html">Contact Us</a></div>
+      <div class="footer-column"><h4>Start Learning</h4><p>Ready to discover something new?</p><a class="footer-cta" href="./contact.html">Get in Touch ↗</a></div>
+    </div>
+    <div class="footer-bottom"><p>© 2026 IvaSkillShare. All rights reserved.</p><p>Learn. Create. Grow.</p></div>
+  </div></footer>
+
+  <script>
+    const menuToggle = document.getElementById("menuToggle");
+    const navigation = document.getElementById("mainNavigation");
+    menuToggle.addEventListener("click", () => {
+      const open = navigation.classList.toggle("nav-open");
+      menuToggle.classList.toggle("menu-active", open);
+      menuToggle.setAttribute("aria-expanded", String(open));
+    });
+    navigation.querySelectorAll("a").forEach(link => link.addEventListener("click", () => {
+      navigation.classList.remove("nav-open");
+      menuToggle.classList.remove("menu-active");
+      menuToggle.setAttribute("aria-expanded", "false");
+    }));
+  </script>
+</body>
+</html>
