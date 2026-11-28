@@ -1,0 +1,111 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | IvaSkillShare</title>
+  <link rel="stylesheet" href="./assets/style.css">
+</head>
+<body>
+  <div class="announcement-bar">Discover your potential. Learn something new. Grow with IvaSkillShare.</div>
+  <header class="header">
+    <div class="container nav">
+      <a href="./index.html" class="logo"><span class="logo-symbol">I</span><span class="logo-text">Iva<span>SkillShare</span></span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false" aria-controls="mainNavigation"><span></span><span></span><span></span></button>
+      <nav class="navigation" id="mainNavigation">
+        <a href="./index.html">Home</a><a href="./about.html">About</a><a href="./courses.html">Courses</a><a href="./how-it-works.html">How It Works</a><a href="./tutors.html">Tutors</a><a href="./testimonials.html">Testimonials</a><a href="./faq.html">FAQ</a><a href="./contact.html" class="nav-button active">Get Started <span>↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="inner-hero">
+      <div class="container inner-hero-content">
+        <div class="breadcrumbs"><a href="./index.html">Home</a> / Contact</div>
+        <span class="section-label">LET'S CONNECT</span>
+        <h1>Have something<br><span>in mind?</span></h1>
+        <p>Tell us what you're interested in learning, ask a question or enquire about sharing your skills as a tutor.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container contact-grid">
+
+        <div class="contact-info-card">
+          <span class="section-label">GET IN TOUCH</span>
+          <h2>Let's start a conversation.</h2>
+          <p>We'd love to hear what interests you. Send an enquiry using the form and include a few details about what you're looking for.</p>
+          <p style="margin-top:25px">You can use this page to enquire about courses, learning opportunities, tutor enquiries or general information.</p>
+        </div>
+
+        <form class="contact-form" id="contactForm">
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" name="name" placeholder="Enter your name" required>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="Enter your email" required>
+          </div>
+
+          <div class="form-group">
+            <label for="subject">What would you like to enquire about?</label>
+            <select id="subject" name="subject" required>
+              <option value="">Select an enquiry type</option>
+              <option value="Courses">Courses and learning</option>
+              <option value="Tutoring">Becoming a tutor</option>
+              <option value="General">General information</option>
+              <option value="Other">Something else</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Your Message</label>
+            <textarea id="message" name="message" placeholder="Tell us how we can help..." required></textarea>
+          </div>
+
+          <button type="submit" class="button button-dark">Submit Enquiry ↗</button>
+          <p id="formMessage" role="status" aria-live="polite" style="font-size:12px;color:var(--muted)"></p>
+          <p class="demo-note">Demo form only. Connect a form service before accepting real enquiries.</p>
+        </form>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand"><a href="./index.html" class="logo footer-logo"><span class="logo-symbol">I</span><span class="logo-text">Iva<span>SkillShare</span></span></a><p>A space to discover interests, develop skills and make learning an inspiring experience.</p></div>
+      <div class="footer-column"><h4>Explore</h4><a href="./about.html">About Us</a><a href="./courses.html">Courses</a><a href="./how-it-works.html">How It Works</a><a href="./tutors.html">Tutors</a></div>
+      <div class="footer-column"><h4>Information</h4><a href="./testimonials.html">Testimonials</a><a href="./faq.html">FAQs</a><a href="./contact.html">Contact Us</a></div>
+      <div class="footer-column"><h4>Start Learning</h4><p>Ready to discover something new?</p><a class="footer-cta" href="./courses.html">Explore Courses ↗</a></div>
+    </div>
+    <div class="footer-bottom"><p>© 2026 IvaSkillShare. All rights reserved.</p><p>Learn. Create. Grow.</p></div>
+  </div></footer>
+
+  <script>
+    const menuToggle = document.getElementById("menuToggle");
+    const navigation = document.getElementById("mainNavigation");
+
+    menuToggle.addEventListener("click", () => {
+      const open = navigation.classList.toggle("nav-open");
+      menuToggle.classList.toggle("menu-active", open);
+      menuToggle.setAttribute("aria-expanded", String(open));
+    });
+
+    navigation.querySelectorAll("a").forEach(link => link.addEventListener("click", () => {
+      navigation.classList.remove("nav-open");
+      menuToggle.classList.remove("menu-active");
+      menuToggle.setAttribute("aria-expanded", "false");
+    }));
+
+    document.getElementById("contactForm").addEventListener("submit", function(event) {
+      event.preventDefault();
+      document.getElementById("formMessage").textContent =
+        "This is a demo form. Please connect a form service to receive enquiries.";
+    });
+  </script>
+</body>
+</html>
